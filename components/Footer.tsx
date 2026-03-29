@@ -203,7 +203,7 @@ export default function Footer() {
                 <div className="flex flex-wrap gap-3">
                   {/* Facebook */}
                   <a
-                    href="https://facebook.com/playcity"
+                    href="https://www.facebook.com/profile.php?id=61587307291278"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group relative w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110 dark:bg-white/5 bg-gray-900/5 dark:border-white/10 border-gray-300/20"
@@ -216,7 +216,7 @@ export default function Footer() {
 
                   {/* Twitter/X */}
                   <a
-                    href="https://twitter.com/playcity"
+                    href="https://x.com/PlayCity13750"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group relative w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110 dark:bg-white/5 bg-gray-900/5 dark:border-white/10 border-gray-300/20"
@@ -229,7 +229,7 @@ export default function Footer() {
 
                   {/* Instagram */}
                   <a
-                    href="https://instagram.com/playcity"
+                    href="https://www.instagram.com/wecare.playcity/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group relative w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110 dark:bg-white/5 bg-gray-900/5 dark:border-white/10 border-gray-300/20"
@@ -242,7 +242,7 @@ export default function Footer() {
 
                   {/* YouTube */}
                   <a
-                    href="https://youtube.com/@playcity"
+                    href="https://www.youtube.com/@PlayCity-t3z"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="group relative w-10 h-10 rounded-full flex items-center justify-center transition-all duration-300 hover:scale-110 dark:bg-white/5 bg-gray-900/5 dark:border-white/10 border-gray-300/20"
