@@ -222,3 +222,18 @@
     animation: subtleGlow 4s ease-in-out infinite;
   }
 }
+
+/* Games section: always-visible horizontal scroll bar */
+.games-scroller::-webkit-scrollbar {
+  height: 10px;
+}
+
+.games-scroller::-webkit-scrollbar-track {
+  background: rgba(128, 128, 128, 0.2);
+  border-radius: 999px;
+}
+
+.games-scroller::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #00f0ff, #ff00ff);
+  border-radius: 999px;
+}
